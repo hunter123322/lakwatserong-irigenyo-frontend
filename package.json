@@ -1,12 +1,26 @@
 {
   "name": "blog-frontend",
+  "version": "1.0.0",
   "private": true,
+  "description": "Look at the [Nuxt Content documentation](https://content.nuxt.com) to learn more.",
+  "homepage": "https://github.com/hunter123322/lakwatserong-irigenyo-frontend#readme",
+  "bugs": {
+    "url": "https://github.com/hunter123322/lakwatserong-irigenyo-frontend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hunter123322/lakwatserong-irigenyo-frontend.git"
+  },
+  "license": "ISC",
+  "author": "",
   "type": "module",
+  "main": "tailwind.config.js",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
-    "preview": "nuxt preview"
+    "preview": "nuxt preview",
+    "deploy": "gh-pages -d .output/public"
   },
   "dependencies": {
     "@nuxt/content": "^3.12.0",
@@ -17,6 +31,8 @@
     "@pinia/nuxt": "^0.11.3",
     "@types/node": "^25.5.0",
     "better-sqlite3": "^12.8.0",
+    "gh-pages": "^6.3.0",
     "nuxt": "^4.4.2"
-  }
+  },
+  "devDependencies": {}
 }
